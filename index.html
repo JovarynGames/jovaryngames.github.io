@@ -6,10 +6,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Jovaryn Games | Ember Courier & Project Polaris</title>
+    <title>Jovaryn Games | Ember Courier</title>
 
     <meta name="description"
-        content="Jovaryn Games is an independent game development studio developing original games, including Ember Courier, alongside browser games and Minecraft Bedrock projects.">
+        content="Jovaryn Games is an independent game development studio. Discover Ember Courier, Project Polaris, browser games and Minecraft Bedrock projects.">
 
     <meta name="author" content="Jovaryn Games">
     <meta name="theme-color" content="#070a0f">
@@ -18,18 +18,22 @@
 
     <meta property="og:type" content="website">
     <meta property="og:title" content="Jovaryn Games | Create. Play. Go Beyond.">
+
     <meta property="og:description"
-        content="Discover Ember Courier, Project Polaris and the Jovaryn Games development portfolio.">
+        content="Discover Ember Courier, our first original playable 3D woodland adventure, and explore the Jovaryn Games portfolio.">
+
     <meta property="og:url" content="https://jovaryngames.com/">
+
     <meta property="og:image"
         content="https://jovaryngames.com/assets/images/polaris/polaris-cover.png">
-    <meta property="og:image:alt" content="Project Polaris promotional artwork">
+
+    <meta property="og:image:alt"
+        content="Project Polaris promotional artwork">
 
     <meta name="twitter:card" content="summary_large_image">
 
-    <link rel="stylesheet" href="css/style.css">
-
     <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="stylesheet" href="css/style.css">
 
     <style>
 
@@ -118,12 +122,56 @@
 
         .availability-note {
             margin-top: 16px;
-            padding: 14px 16px;
-            border: 1px solid var(--border, #334155);
+            padding: 20px;
+            border: 1px solid var(--green-border, #4ade8044);
             border-radius: 12px;
+            background: rgba(74, 222, 128, 0.04);
             color: var(--text-2, #9ca3af);
             font-size: 0.85rem;
             line-height: 1.7;
+        }
+
+        .availability-note strong {
+            display: block;
+            margin-bottom: 10px;
+            color: var(--green, #4ade80);
+            font-size: 1rem;
+        }
+
+        .availability-note p {
+            margin: 8px 0;
+        }
+
+        .ember-download-button {
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            margin-top: 15px;
+            text-align: center;
+        }
+
+        .download-instructions {
+            margin-top: 20px;
+            padding-top: 15px;
+            border-top: 1px solid var(--border, #334155);
+        }
+
+        .download-instructions h4 {
+            margin-bottom: 8px;
+            color: var(--text, #e6edf3);
+            font-size: 0.95rem;
+        }
+
+        .download-instructions ol {
+            padding-left: 20px;
+        }
+
+        .download-instructions li {
+            margin-bottom: 5px;
+        }
+
+        .download-instructions code {
+            overflow-wrap: anywhere;
         }
 
         .static-count {
@@ -219,6 +267,7 @@
         }
 
         @media (max-width: 760px) {
+
             .ember-art {
                 min-height: 240px;
             }
@@ -226,16 +275,29 @@
             .contact-card {
                 padding: 24px 18px;
             }
+
+            .availability-note {
+                padding: 15px;
+            }
+
+            .ember-download-button {
+                width: 100%;
+            }
+
         }
 
     </style>
+
 </head>
 
 <body>
 
-    <!-- LOADER -->
+    <!-- ==========================================
+         LOADER
+    ========================================== -->
 
     <div class="loader" id="loader">
+
         <div class="loader-inner">
 
             <div class="loader-logo">
@@ -249,23 +311,31 @@
             <p>Loading Studio...</p>
 
         </div>
+
     </div>
 
     <div class="scroll-progress" id="scrollProgress"></div>
 
-    <div class="site-toast" id="siteToast"
-        role="status" aria-live="polite">
+    <div class="site-toast"
+        id="siteToast"
+        role="status"
+        aria-live="polite">
     </div>
 
-    <!-- NAVIGATION -->
+    <!-- ==========================================
+         NAVIGATION
+    ========================================== -->
 
     <header class="header" id="header">
 
         <nav class="navbar" aria-label="Main navigation">
 
-            <a href="#home" class="logo"
+            <a href="#home"
+                class="logo"
                 aria-label="Jovaryn Games home">
+
                 JOVARYN <span>GAMES</span>
+
             </a>
 
             <ul class="nav-links" id="navLinks">
@@ -283,14 +353,17 @@
 
             <div class="nav-actions">
 
-                <button class="theme-toggle" id="themeToggle"
-                    type="button" aria-label="Switch color theme">
+                <button class="theme-toggle"
+                    id="themeToggle"
+                    type="button"
+                    aria-label="Switch color theme">
 
                     <span id="themeIcon">☀</span>
 
                 </button>
 
-                <button class="menu-toggle" id="menuToggle"
+                <button class="menu-toggle"
+                    id="menuToggle"
                     type="button"
                     aria-label="Open navigation menu"
                     aria-expanded="false"
@@ -310,7 +383,9 @@
 
     <main>
 
-        <!-- HERO -->
+        <!-- ==========================================
+             HERO
+        ========================================== -->
 
         <section class="hero section" id="home">
 
@@ -333,8 +408,11 @@
                 <div class="hero-content reveal">
 
                     <div class="hero-badge">
+
                         <span></span>
+
                         Independent Game Development Studio
+
                     </div>
 
                     <h1>
@@ -343,9 +421,11 @@
                     </h1>
 
                     <div class="tagline">
+
                         <span>Create.</span>
                         <span>Play.</span>
                         <span>Go Beyond.</span>
+
                     </div>
 
                     <p class="hero-description">
@@ -353,8 +433,8 @@
                         From browser games and Minecraft Bedrock add-ons
                         to original game development.
 
-                        Discover our first original playable game,
-                        Ember Courier, and explore our development journey.
+                        Discover Ember Courier, our first original
+                        playable 3D woodland adventure.
 
                     </p>
 
@@ -425,7 +505,9 @@
 
         </section>
 
-        <!-- EMBER COURIER AND BROWSER GAMES -->
+        <!-- ==========================================
+             ORIGINAL GAMES
+        ========================================== -->
 
         <section class="games-section section" id="games">
 
@@ -440,13 +522,17 @@
                     <h2>Discover Our <span>Games</span></h2>
 
                     <p>
+
                         Original adventures and the browser games
                         that shaped our development journey.
+
                     </p>
 
                 </div>
 
-                <!-- EMBER COURIER -->
+                <!-- ==========================================
+                     EMBER COURIER VERSION 1.0
+                ========================================== -->
 
                 <article class="project-card flagship-card reveal"
                     id="ember-courier">
@@ -474,13 +560,13 @@
                             </span>
 
                             <span class="version">
-                                Original Game
+                                Version 1.0
                             </span>
 
                         </div>
 
                         <span class="project-category">
-                            3D Woodland Adventure
+                            Original 3D Woodland Adventure
                         </span>
 
                         <h3>Ember Courier</h3>
@@ -488,27 +574,35 @@
                         <p>
 
                             Ember Courier is Jovaryn Games' first
-                            original playable game.
-
-                            Explore a woodland environment, carry
-                            an ember, collect sparks and deliver
-                            its light to beacons.
+                            original playable game, developed
+                            using Unity.
 
                         </p>
 
                         <p>
 
-                            The project represents our next step
-                            into original game development.
+                            Explore a woodland environment,
+                            carry an ember, collect nine sparks
+                            and activate three beacons to
+                            complete your delivery.
 
-                            It is a playable prototype, not a
-                            finished commercial product.
+                        </p>
+
+                        <p>
+
+                            Ember Courier represents our next
+                            step into original game development.
+
+                            It is a playable prototype, not
+                            a finished commercial product.
 
                         </p>
 
                         <div class="technology-badges">
 
+                            <span>Unity</span>
                             <span>3D Adventure</span>
+                            <span>Windows</span>
                             <span>Exploration</span>
                             <span>Ember Delivery</span>
                             <span>Sparks</span>
@@ -516,15 +610,82 @@
 
                         </div>
 
+                        <!-- WINDOWS DOWNLOAD -->
+
                         <div class="availability-note">
 
-                            <strong>Download coming soon.</strong>
+                            <strong>
+                                Version 1.0 — Playable Prototype
+                            </strong>
 
-                            <br>
+                            <p>
+                                Platform: Windows PC
+                            </p>
 
-                            A public download will be added after
-                            the Windows build and its ZIP package
-                            have been verified.
+                            <p>
+                                Format: ZIP archive
+                            </p>
+
+                            <p>
+
+                                Developer gameplay testing and
+                                independent Windows testing have
+                                been completed.
+
+                            </p>
+
+                            <a
+                                href="downloads/Ember_Courier_v1.0_Windows.zip"
+                                class="button primary-button ember-download-button"
+                                download="Ember_Courier_v1.0_Windows.zip"
+                                aria-label="Download Ember Courier Version 1.0 for Windows">
+
+                                ↓ Download for Windows
+
+                            </a>
+
+                            <!-- INSTALLATION INSTRUCTIONS -->
+
+                            <div class="download-instructions">
+
+                                <h4>How to Play</h4>
+
+                                <ol>
+
+                                    <li>
+                                        Download the game ZIP.
+                                    </li>
+
+                                    <li>
+                                        Extract all files into one folder.
+                                    </li>
+
+                                    <li>
+                                        Open the extracted game folder.
+                                    </li>
+
+                                    <li>
+                                        Launch
+                                        <code>Ember Courior 3D.exe</code>.
+                                    </li>
+
+                                    <li>
+                                        Collect the sparks, activate
+                                        the beacons and complete
+                                        your delivery.
+                                    </li>
+
+                                </ol>
+
+                                <p>
+
+                                    Keep all Unity game files
+                                    together. Unity Editor is
+                                    not required to play.
+
+                                </p>
+
+                            </div>
 
                         </div>
 
@@ -532,7 +693,9 @@
 
                 </article>
 
-                <!-- TEMPLE OF TRIALS -->
+                <!-- ==========================================
+                     TEMPLE OF TRIALS
+                ========================================== -->
 
                 <div class="section-heading reveal"
                     style="margin-top:60px">
@@ -557,6 +720,7 @@
                         <div class="temple-sun"></div>
 
                         <div class="temple-pillar temple-pillar-left"></div>
+
                         <div class="temple-pillar temple-pillar-right"></div>
 
                         <div class="temple-door">
@@ -575,14 +739,24 @@
 
                         <div class="badges">
 
-                            <span class="status released">Released</span>
-                            <span class="version">Version 1.0</span>
-                            <span class="difficulty advanced">Advanced</span>
+                            <span class="status released">
+                                Released
+                            </span>
+
+                            <span class="version">
+                                Version 1.0
+                            </span>
+
+                            <span class="difficulty advanced">
+                                Advanced
+                            </span>
 
                         </div>
 
                         <span class="project-category">
+
                             Release #001 · Adventure / Puzzle Browser Game
+
                         </span>
 
                         <h3>Temple of Trials</h3>
@@ -607,14 +781,16 @@
 
                         <div class="project-actions">
 
-                            <a href="https://jovaryngames.com/temple-of-trials/"
+                            <a
+                                href="https://jovaryngames.com/temple-of-trials/"
                                 class="project-button primary-project-button">
 
                                 Play Game
 
                             </a>
 
-                            <a href="https://github.com/JovarynGames"
+                            <a
+                                href="https://github.com/JovarynGames"
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 class="project-button secondary-project-button">
@@ -633,7 +809,9 @@
 
         </section>
 
-        <!-- PROJECT POLARIS -->
+        <!-- ==========================================
+             PROJECT POLARIS
+        ========================================== -->
 
         <section class="latest-section section" id="polaris">
 
@@ -647,7 +825,9 @@
 
                     <h2>Project <span>Polaris</span></h2>
 
-                    <p>Jovaryn Games Release Candidate 1.</p>
+                    <p>
+                        Jovaryn Games Release Candidate 1.
+                    </p>
 
                 </div>
 
@@ -748,8 +928,10 @@
                             </strong>
 
                             <p>
+
                                 Approved as Release Candidate 1.
                                 This is not a final commercial release.
+
                             </p>
 
                         </div>
@@ -818,7 +1000,9 @@
 
         </section>
 
-        <!-- MINECRAFT BEDROCK PROJECTS -->
+        <!-- ==========================================
+             MINECRAFT BEDROCK PROJECTS
+        ========================================== -->
 
         <section class="addons-section section" id="addons">
 
@@ -833,8 +1017,10 @@
                     <h2>Bedrock <span>Projects</span></h2>
 
                     <p>
+
                         From the first elemental tools to complete
                         Minecraft Bedrock adventures.
+
                     </p>
 
                 </div>
@@ -864,12 +1050,19 @@
 
                             <div class="badges">
 
-                                <span class="status released">Released</span>
-                                <span class="version">Version 1.0</span>
+                                <span class="status released">
+                                    Released
+                                </span>
+
+                                <span class="version">
+                                    Version 1.0
+                                </span>
 
                             </div>
 
-                            <span class="project-category">Release #002</span>
+                            <span class="project-category">
+                                Release #002
+                            </span>
 
                             <h3>Elemental Tools</h3>
 
@@ -910,7 +1103,8 @@
 
                                 </span>
 
-                                <a href="downloads/Elemental-Tools-v1.0.mcaddon"
+                                <a
+                                    href="downloads/Elemental-Tools-v1.0.mcaddon"
                                     class="mini-action download-action"
                                     download>
 
@@ -932,6 +1126,7 @@
                         <div class="addon-project-art guardians-art">
 
                             <div class="guardian-orbit guardian-orbit-one"></div>
+
                             <div class="guardian-orbit guardian-orbit-two"></div>
 
                             <div class="guardian-symbol">
@@ -953,12 +1148,19 @@
 
                             <div class="badges">
 
-                                <span class="status released">Released</span>
-                                <span class="version">Version 1.0</span>
+                                <span class="status released">
+                                    Released
+                                </span>
+
+                                <span class="version">
+                                    Version 1.0
+                                </span>
 
                             </div>
 
-                            <span class="project-category">Release #003</span>
+                            <span class="project-category">
+                                Release #003
+                            </span>
 
                             <h3>Elemental Guardians</h3>
 
@@ -999,7 +1201,8 @@
 
                                 </span>
 
-                                <a href="downloads/Elemental-Guardians-v1.0.mcaddon"
+                                <a
+                                    href="downloads/Elemental-Guardians-v1.0.mcaddon"
                                     class="mini-action download-action guardians-download"
                                     download>
 
@@ -1021,6 +1224,7 @@
                         <div class="addon-project-art trials-art">
 
                             <div class="trial-ring trial-ring-one"></div>
+
                             <div class="trial-ring trial-ring-two"></div>
 
                             <div class="trial-core">V</div>
@@ -1039,12 +1243,19 @@
 
                             <div class="badges">
 
-                                <span class="status released">Released</span>
-                                <span class="version">Version 1.0</span>
+                                <span class="status released">
+                                    Released
+                                </span>
+
+                                <span class="version">
+                                    Version 1.0
+                                </span>
 
                             </div>
 
-                            <span class="project-category">Release #004</span>
+                            <span class="project-category">
+                                Release #004
+                            </span>
 
                             <h3>Elemental Trials</h3>
 
@@ -1073,7 +1284,9 @@
 
                                 <strong>⚔ Elemental Master Sword</strong>
 
-                                <span>12 Damage • 2500 Durability</span>
+                                <span>
+                                    12 Damage • 2500 Durability
+                                </span>
 
                             </div>
 
@@ -1095,7 +1308,8 @@
 
                                 </span>
 
-                                <a href="downloads/Elemental-Trials-v1.0.mcaddon"
+                                <a
+                                    href="downloads/Elemental-Trials-v1.0.mcaddon"
                                     class="mini-action download-action trials-download"
                                     download>
 
@@ -1132,8 +1346,13 @@
 
                             <div class="badges">
 
-                                <span class="status released">Released</span>
-                                <span class="version">Release #005</span>
+                                <span class="status released">
+                                    Released
+                                </span>
+
+                                <span class="version">
+                                    Release #005
+                                </span>
 
                             </div>
 
@@ -1181,10 +1400,10 @@
 
                                 </a>
 
-                                <a href="downloads/The-Elemental-Realms-v1.0.mcaddon"
+                                <a
+                                    href="downloads/The-Elemental-Realms-v1.0.mcaddon"
                                     class="mini-action download-action"
-                                    download="The-Elemental-Realms-v1.0.mcaddon"
-                                    aria-label="Download The Elemental Realms">
+                                    download="The-Elemental-Realms-v1.0.mcaddon">
 
                                     ↓ Download
 
@@ -1202,7 +1421,9 @@
 
         </section>
 
-        <!-- LEARNING PROJECTS -->
+        <!-- ==========================================
+             LEARNING PROJECTS
+        ========================================== -->
 
         <section class="learning-section section" id="learning">
 
@@ -1244,7 +1465,7 @@
 
                 <div class="learning-grid">
 
-                    <!-- PARKOUR -->
+                    <!-- MINECRAFT PARKOUR ADVENTURE -->
 
                     <article class="learning-card reveal">
 
@@ -1264,7 +1485,9 @@
 
                             <div class="badges">
 
-                                <span class="status released">Completed</span>
+                                <span class="status released">
+                                    Completed
+                                </span>
 
                                 <span class="difficulty intermediate">
                                     Intermediate
@@ -1296,7 +1519,8 @@
 
                             <div class="project-actions">
 
-                                <a href="https://umercodingguy.github.io/minecraft-parkour-adventure/"
+                                <a
+                                    href="https://umercodingguy.github.io/minecraft-parkour-adventure/"
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     class="project-button primary-project-button">
@@ -1305,7 +1529,8 @@
 
                                 </a>
 
-                                <a href="https://github.com/UmerCodingGuy/minecraft-parkour-adventure"
+                                <a
+                                    href="https://github.com/UmerCodingGuy/minecraft-parkour-adventure"
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     class="project-button secondary-project-button">
@@ -1320,7 +1545,7 @@
 
                     </article>
 
-                    <!-- ZOMBIE ESCAPE -->
+                    <!-- MINECRAFT ZOMBIE ESCAPE -->
 
                     <article class="learning-card reveal">
 
@@ -1345,7 +1570,9 @@
 
                             <div class="badges">
 
-                                <span class="status released">Completed</span>
+                                <span class="status released">
+                                    Completed
+                                </span>
 
                                 <span class="difficulty intermediate">
                                     Intermediate
@@ -1378,7 +1605,8 @@
 
                             <div class="project-actions">
 
-                                <a href="https://umercodingguy.github.io/minecraft-zombie-escape/"
+                                <a
+                                    href="https://umercodingguy.github.io/minecraft-zombie-escape/"
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     class="project-button primary-project-button">
@@ -1387,7 +1615,8 @@
 
                                 </a>
 
-                                <a href="https://github.com/UmerCodingGuy/minecraft-zombie-escape"
+                                <a
+                                    href="https://github.com/UmerCodingGuy/minecraft-zombie-escape"
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     class="project-button secondary-project-button">
@@ -1402,7 +1631,7 @@
 
                     </article>
 
-                    <!-- CREEPER DEFENSE -->
+                    <!-- MINECRAFT CREEPER DEFENSE -->
 
                     <article class="learning-card reveal">
 
@@ -1423,7 +1652,9 @@
 
                             <div class="badges">
 
-                                <span class="status released">Completed</span>
+                                <span class="status released">
+                                    Completed
+                                </span>
 
                                 <span class="difficulty intermediate">
                                     Intermediate
@@ -1455,7 +1686,8 @@
 
                             <div class="project-actions">
 
-                                <a href="https://umercodingguy.github.io/minecraft-creeper-defense/"
+                                <a
+                                    href="https://umercodingguy.github.io/minecraft-creeper-defense/"
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     class="project-button primary-project-button">
@@ -1464,7 +1696,8 @@
 
                                 </a>
 
-                                <a href="https://github.com/UmerCodingGuy/minecraft-creeper-defense"
+                                <a
+                                    href="https://github.com/UmerCodingGuy/minecraft-creeper-defense"
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     class="project-button secondary-project-button">
@@ -1479,13 +1712,14 @@
 
                     </article>
 
-                    <!-- REDSTONE FACTORY -->
+                    <!-- MINECRAFT REDSTONE FACTORY -->
 
                     <article class="learning-card reveal">
 
                         <div class="learning-cover factory-cover">
 
                             <div class="factory-machine machine-left"></div>
+
                             <div class="factory-machine machine-right"></div>
 
                             <div class="factory-belt">
@@ -1504,7 +1738,9 @@
 
                             <div class="badges">
 
-                                <span class="status released">Completed</span>
+                                <span class="status released">
+                                    Completed
+                                </span>
 
                                 <span class="difficulty advanced">
                                     Advanced
@@ -1536,7 +1772,8 @@
 
                             <div class="project-actions">
 
-                                <a href="https://umercodingguy.github.io/minecraft-redstone-factory/"
+                                <a
+                                    href="https://umercodingguy.github.io/minecraft-redstone-factory/"
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     class="project-button primary-project-button">
@@ -1545,7 +1782,8 @@
 
                                 </a>
 
-                                <a href="https://github.com/UmerCodingGuy/minecraft-redstone-factory"
+                                <a
+                                    href="https://github.com/UmerCodingGuy/minecraft-redstone-factory"
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     class="project-button secondary-project-button">
@@ -1566,7 +1804,9 @@
 
         </section>
 
-        <!-- RELEASE HISTORY -->
+        <!-- ==========================================
+             RELEASE HISTORY
+        ========================================== -->
 
         <section class="release-history section" id="releases">
 
@@ -1583,8 +1823,8 @@
                     <p>
 
                         Our numbered releases and development
-                        milestones, from Temple of Trials to
-                        Ember Courier.
+                        milestones, from Temple of Trials
+                        to Ember Courier.
 
                     </p>
 
@@ -1608,7 +1848,8 @@
                                 The first official flagship browser game.
                             </p>
 
-                            <a href="https://jovaryngames.com/temple-of-trials/"
+                            <a
+                                href="https://jovaryngames.com/temple-of-trials/"
                                 class="project-button secondary-project-button release-link">
 
                                 Play Game
@@ -1637,7 +1878,8 @@
                                 The first official Minecraft Bedrock add-on.
                             </p>
 
-                            <a href="downloads/Elemental-Tools-v1.0.mcaddon"
+                            <a
+                                href="downloads/Elemental-Tools-v1.0.mcaddon"
                                 class="project-button secondary-project-button release-link"
                                 download>
 
@@ -1667,7 +1909,8 @@
                                 Introduced custom elemental entities.
                             </p>
 
-                            <a href="downloads/Elemental-Guardians-v1.0.mcaddon"
+                            <a
+                                href="downloads/Elemental-Guardians-v1.0.mcaddon"
                                 class="project-button secondary-project-button release-link"
                                 download>
 
@@ -1700,7 +1943,8 @@
 
                             </p>
 
-                            <a href="downloads/Elemental-Trials-v1.0.mcaddon"
+                            <a
+                                href="downloads/Elemental-Trials-v1.0.mcaddon"
                                 class="project-button secondary-project-button release-link"
                                 download>
 
@@ -1733,7 +1977,8 @@
 
                             </p>
 
-                            <a href="downloads/The-Elemental-Realms-v1.0.mcaddon"
+                            <a
+                                href="downloads/The-Elemental-Realms-v1.0.mcaddon"
                                 class="project-button secondary-project-button release-link"
                                 download>
 
@@ -1781,42 +2026,47 @@
 
                     <div class="release-line"></div>
 
-                    <!-- EMBER COURIER PROTOTYPE -->
+                    <!-- EMBER COURIER V1.0 -->
 
                     <article class="release-item reveal">
 
                         <div class="release-number"
                             style="font-size:1rem">
 
-                            DEV
+                            V1.0
 
                         </div>
 
                         <div class="release-content">
 
-                            <span>Playable Prototype</span>
+                            <span>
+                                Original Game · Playable Prototype
+                            </span>
 
                             <h3>Ember Courier</h3>
 
                             <p>
 
-                                Our first original playable 3D game.
-                                Not yet a numbered public release.
+                                Jovaryn Games' first original playable
+                                3D adventure, available for Windows.
 
                             </p>
 
                             <a href="#ember-courier"
                                 class="project-button secondary-project-button release-link">
 
-                                Discover Game
+                                View Game
 
                             </a>
 
-                            <p style="margin-top:12px">
+                            <a
+                                href="downloads/Ember_Courier_v1.0_Windows.zip"
+                                class="project-button primary-project-button release-link"
+                                download="Ember_Courier_v1.0_Windows.zip">
 
-                                Download coming soon.
+                                ↓ Download V1.0 for Windows
 
-                            </p>
+                            </a>
 
                         </div>
 
@@ -1828,7 +2078,9 @@
 
         </section>
 
-        <!-- STUDIO TIMELINE -->
+        <!-- ==========================================
+             STUDIO TIMELINE
+        ========================================== -->
 
         <section class="studio-timeline-section">
 
@@ -1881,7 +2133,7 @@
 
                     <div class="timeline-current">
                         <span>06</span>
-                        <strong>Ember Courier</strong>
+                        <strong>Ember Courier V1.0</strong>
                     </div>
 
                     <i aria-hidden="true">↓</i>
@@ -1897,7 +2149,9 @@
 
         </section>
 
-        <!-- MILESTONES -->
+        <!-- ==========================================
+             STUDIO MILESTONES
+        ========================================== -->
 
         <section class="milestones-section">
 
@@ -1943,9 +2197,9 @@
                         <h3>First Original Playable Game</h3>
                     </article>
 
-                    <article class="milestone future-milestone reveal">
-                        <span>□</span>
-                        <h3>First Original Public Download</h3>
+                    <article class="milestone completed reveal">
+                        <span>✓</span>
+                        <h3>First Original Windows Build</h3>
                     </article>
 
                     <article class="milestone future-milestone reveal">
@@ -1959,7 +2213,9 @@
 
         </section>
 
-        <!-- VERIFIED STATIC STATISTICS -->
+        <!-- ==========================================
+             STATIC STUDIO STATISTICS
+        ========================================== -->
 
         <section class="stats-section">
 
@@ -2048,7 +2304,9 @@
 
         </section>
 
-        <!-- GITHUB PORTFOLIO -->
+        <!-- ==========================================
+             GITHUB PORTFOLIO
+        ========================================== -->
 
         <section class="github-section">
 
@@ -2139,7 +2397,7 @@
 
                         <strong>1</strong>
 
-                        <span>Ember Courier</span>
+                        <span>Ember Courier V1.0</span>
 
                     </article>
 
@@ -2149,7 +2407,9 @@
 
         </section>
 
-        <!-- ABOUT JOVARYN GAMES -->
+        <!-- ==========================================
+             ABOUT JOVARYN GAMES
+        ========================================== -->
 
         <section class="about-section section" id="about">
 
@@ -2259,16 +2519,16 @@
 
                 </div>
 
+                <!-- CODE ART -->
+
                 <div class="code-card reveal">
 
                     <div class="code-header">
 
                         <div>
-
                             <span></span>
                             <span></span>
                             <span></span>
-
                         </div>
 
                         <p>studio-v3.0.js</p>
@@ -2333,7 +2593,9 @@
 
         </section>
 
-        <!-- CONTACT US -->
+        <!-- ==========================================
+             CONTACT US
+        ========================================== -->
 
         <section class="github-section section" id="contact">
 
@@ -2376,7 +2638,8 @@
 
                     </a>
 
-                    <a href="mailto:jovaryngames@gmail.com?subject=Jovaryn%20Games%20Inquiry"
+                    <a
+                        href="mailto:jovaryngames@gmail.com?subject=Jovaryn%20Games%20Inquiry"
                         class="button primary-button">
 
                         Send Email →
@@ -2398,7 +2661,9 @@
 
         </section>
 
-        <!-- FUTURE PLANS -->
+        <!-- ==========================================
+             FUTURE PLANS
+        ========================================== -->
 
         <section class="version-three-section">
 
@@ -2409,9 +2674,7 @@
                     <div>
 
                         <span class="section-label">
-
                             THE NEXT CHAPTER
-
                         </span>
 
                         <h2>Building Original Games</h2>
@@ -2450,7 +2713,9 @@
 
     </main>
 
-    <!-- FOOTER -->
+    <!-- ==========================================
+         FOOTER
+    ========================================== -->
 
     <footer class="footer">
 
@@ -2540,7 +2805,7 @@
 
                     <a href="#contact">Contact Us</a>
 
-                    <span>Ember Courier — Playable Prototype</span>
+                    <span>Ember Courier — V1.0 Playable Prototype</span>
 
                     <span>Project Polaris — RC1 Approved</span>
 
@@ -2603,6 +2868,7 @@
     <noscript>
 
         <style>
+
             .loader {
                 display: none !important;
             }
@@ -2612,6 +2878,7 @@
                 transform: none !important;
                 visibility: visible !important;
             }
+
         </style>
 
         <div class="noscript">
